@@ -1,0 +1,20 @@
+{
+    "name": "houseunlimited/client-crm",
+    "description": "Client CRM for House Unlimited - manage properties, agents, transactions, and messages.",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philip"
+        }
+    ],
+    "require": {
+        "pusher/pusher-php-server": "*",
+        "phpmailer/phpmailer": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}

@@ -1,0 +1,64 @@
+body {
+  font-family: 'Inter', sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+.dark-mode {
+  background: #0f172a !important;
+  color: #e2e8f0;
+}
+.dark-mode .card,
+.dark-mode .navbar,
+.dark-mode .modal-content {
+  background: #1e293b;
+  color: #e2e8f0;
+  border-color: #334155;
+}
+.dark-mode .form-control,
+.dark-mode .form-select {
+  background: #334155;
+  border-color: #475569;
+  color: #e2e8f0;
+}
+.hero {
+  border-radius: 0 0 2rem 2rem;
+  overflow: hidden;
+}
+.property-card {
+  border: none;
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.property-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+.property-card img {
+  height: 200px;
+  object-fit: cover;
+}
+.badge {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.65rem;
+}
+.whatsapp-float {
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+#price-value {
+  font-weight: 600;
+  color: #3b82f6;
+}
+.modal-content {
+  border-radius: 1rem;
+}
+.carousel-item img {
+  border-radius: 0.75rem;
+  height: 300px;
+  object-fit: cover;
+}
